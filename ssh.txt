@@ -1,0 +1,16 @@
+steps to use ssh :
+ 
+1. generate a new ssh key 
+
+ssh-keygen -t ed25519 -C "jay74082@gmail.com" -f ~/.shh/config
+
+2. custom key in ssh config:
+
+nano ~/.ssh/config
+
+3. connect with 
+
+ssh linuxvm
+
+
+
